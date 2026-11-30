@@ -1,0 +1,10 @@
+[
+ {"id":"1","name":"코카콜라 제로","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/zero.png","link":"","purchases":29},
+ {"id":"2","name":"코카콜라","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/cola.png","link":"","purchases":28},
+ {"id":"3","name":"환타 오렌지","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/fanta.png","link":"","purchases":24},
+ {"id":"4","name":"스프라이트","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/sprite.png","link":"","purchases":20},
+ {"id":"5","name":"코카콜라 제로","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/zero.png","link":"","purchases":19},
+ {"id":"6","name":"코카콜라","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/cola.png","link":"","purchases":18},
+ {"id":"7","name":"환타 오렌지","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/fanta.png","link":"","purchases":14},
+ {"id":"8","name":"스프라이트","category":"음료","subcategory":"청량 · 탄산음료","price":2000,"image":"/assets/sprite.png","link":"","purchases":10}
+]
